@@ -24,6 +24,7 @@ TARGET = "/output/entry.png"
 
 
 # Revision: crooked heart is the payoff, owl stays proud.
+# Second pass: sleepy eye and apron read at thumbnail size.
 def main():
     os.makedirs(os.path.dirname(TARGET), exist_ok=True)
     with open(SOURCE, "rb") as src, open(TARGET, "wb") as dst:
